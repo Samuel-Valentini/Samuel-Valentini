@@ -118,7 +118,7 @@ I am also open to full-stack developer roles and to hybrid opportunities in Tren
 ## GitHub activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Samuel-Valentini&show_icons=true&hide_title=true&hide_border=true&rank_icon=github" alt="Samuel Valentini GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Samuel-Valentini&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="Samuel Valentini GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samuel-Valentini&layout=compact&hide_border=true&langs_count=8" alt="Samuel Valentini top languages" />
 </p>
 
